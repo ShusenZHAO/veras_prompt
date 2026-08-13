@@ -2,13 +2,14 @@
 
 本仓库收录《Prompt Like a Pro with Veras》V2.2 中文版 PDF，方便在线浏览、下载与分享。
 
+译者：ShusenZHAO（赵树森）
+
 ## 文档
 
-- [Prompt Like a Pro with Veras - V2.2 中文版](./Prompt-like-a-pro-with-Veras-V2-2-CN.pdf)
+- [Prompt Like a Pro with Veras - V2.2 中文版](./Prompt-like-a-pro-with-Veras-V2.2-CN.pdf)
 - 格式：PDF
 - 页数：28 页
 - 文件大小：约 19.0 MiB
-- SHA-256：`98cf8c9dc0345182db9816a4c0f95aa28dc134b93e44a10e96f75a144ab74ef1`
 
 ## 使用说明
 
